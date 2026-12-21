@@ -49,6 +49,12 @@ An active twin-T notch filter that strips the 196 Hz open-G fundamental out of a
 **Punch Force** — punch analysis from video
 Estimates punch speed and mechanics from 120 fps side-view iPhone video using MediaPipe Pose: it cleans the wrist track, auto-detects punch peaks, and extracts per-punch features like peak speed, snap, elbow angle, and hip/shoulder rotation. Python, MediaPipe, OpenCV, NumPy.
 
+**AVR Speed-Trap** — EE 109 final project
+A bare-metal embedded build on an ATmega328P: an ultrasonic rangefinder clocks a passing object's speed in mm/s, a rotary encoder sets a threshold saved to EEPROM, and the device drives a servo gauge, a buzzer, an RGB LED, and an LCD while transmitting readings over serial to a second unit. Three hardware timers run in parallel (buzzer, rangefinder/stopwatch, servo PWM) and the whole thing is interrupt-driven. AVR C, avr-gcc.
+
+**IoT Sensor Board** — EE 250L
+A custom sensor board I designed in KiCad (ESP32-S3 module with light, temperature, and vibration sensors, a button, and an LED) with ESP-IDF firmware that reads the photoresistor and thermistor over the ADC with calibration, counts vibration-switch edges, and reacts to the button in real time. C, ESP-IDF, KiCad.
+
 ## Experience
 
 - **Alif Semiconductor** — Post-Silicon Validation Intern (Summer 2026). Bare-metal C firmware validation on Arm Cortex-M55 silicon: unified fragmented per-chip peripheral test code into one framework (UART, SPI, I2C, I3C, SD, MIPI), characterized peripherals across voltage and temperature up to 105 °C to find failure thresholds, and root-caused a TrustZone scatter-file BusFault in `SystemInit()`. Arm Compiler 6, CMSIS, J-Link/JTAG, Python.
