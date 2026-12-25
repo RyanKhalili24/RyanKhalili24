@@ -1,8 +1,6 @@
 # Ryan Khalili
 
-Junior studying Electrical & Computer Engineering at USC, looking for a Summer 2027 internship in embedded systems, firmware, chips, or AI.
-
-I like working on the line where software meets hardware: bare-metal C on a brand-new chip, CUDA kernels on a GPU, a camera and a servo that have to agree on where something is in the real world. Last summer I did post-silicon validation at Alif Semiconductor, debugging firmware on new Arm Cortex-M55 silicon. The projects below are mostly me chasing that same boundary from the other side. Long term, I want to build an AI hardware company.
+ECE junior at USC working on embedded systems, firmware, chips, and AI. Previously a post-silicon validation intern at Alif Semiconductor.
 
 ## Tech Stack
 
@@ -44,7 +42,7 @@ I like working on the line where software meets hardware: bare-metal C on a bran
 - Built on a Pascal GPU to learn the GPU stack from the ground up
 - `C` · `CUDA` · `Python`
 
-**Active Notch-Filter Guitar** — "The Corrupted Chord"
+**Active Notch-Filter Guitar**
 - Active twin-T notch filter that strips the 196 Hz fundamental out of a guitar pickup's signal
 - Simulated in LTspice (~40 dB rejection at the notch), then laid out and routed a 4-layer board in KiCad
 - Hand-assembled the SMD board with a solder-paste stencil and hot-plate reflow, built into a playable cigar-box guitar
@@ -60,10 +58,10 @@ I like working on the line where software meets hardware: bare-metal C on a bran
 **Punch Force** *(in progress)*
 - Estimates punch speed and mechanics from 120 fps side-view video using MediaPipe Pose
 - Cleans the wrist track, auto-detects punch peaks, and extracts per-punch features (peak speed, snap, elbow angle, hip/shoulder rotation)
-- Next: a force model trained on IMU-labeled impacts
+- Next: a force model validated against measured bag impacts
 - `Python` · `MediaPipe` · `OpenCV`
 
-**Coach AI** — iOS accountability coach
+**Coach AI**
 - Native SwiftUI app where a Claude-powered coach turns your goals into plans, habits, and tasks, nudges you, and shields distracting apps via Apple Screen Time
 - ~32k lines of Swift on an 851-line Firebase backend that keeps the model key server-side, caps AI spend per user, and gates every call on a RevenueCat subscription
 - Built and submitted to the App Store, with my brother
@@ -80,21 +78,11 @@ I like working on the line where software meets hardware: bare-metal C on a bran
 - ESP-IDF firmware reads the photoresistor and thermistor over the ADC with calibration, counts vibration-switch edges, and reacts to the button in real time
 - `C` · `ESP-IDF` · `KiCad`
 
-### Also building
-
-**WrapClub** *(in progress)*
-- A mobile app that gets Jewish college students to put on tefillin daily: a morning photo builds a streak (Shabbat and holidays don't break it), with leaderboards by school and community
-- `React Native (Expo)` · `Supabase`
-
-**Pilly** *(in progress)*
-- An iOS supplement-reminder app that schedules doses around your wake, meal, and sleep times and sends actionable reminders
-- `Swift/SwiftUI` · `SwiftData`
-
 ## Experience
 
-- **Alif Semiconductor** — Post-Silicon Validation Intern (Summer 2026). Bare-metal C firmware validation on Arm Cortex-M55 silicon: unified fragmented per-chip peripheral test code into one framework, characterized peripherals across voltage and temperature up to 105 °C, and root-caused a TrustZone scatter-file BusFault in `SystemInit()`. Arm Compiler 6, CMSIS, J-Link/JTAG, Python.
-- **Anvara** — Software Engineer Intern. Built the Campaigns feature end to end (data model, API, and UI) for a sports-sponsorship marketplace, plus work on brand-to-opportunity recommendation scoring. React, TypeScript, GraphQL.
-- **Nextware Technologies** — Software Engineer Intern. Front-end work on a wildfire-detection web portal (JavaScript/jQuery on a PHP backend).
+- **Alif Semiconductor** | Post-Silicon Validation Intern (Summer 2026). Bare-metal C firmware validation on Arm Cortex-M55 silicon: unified fragmented per-chip peripheral test code into one framework, characterized peripherals across voltage and temperature up to 105 °C, and root-caused a TrustZone scatter-file BusFault in `SystemInit()`. Arm Compiler 6, CMSIS, J-Link/JTAG, Python.
+- **Anvara** | Software Engineer Intern. Built the Campaigns feature end to end (data model, API, and UI) for a sports-sponsorship marketplace, plus work on brand-to-opportunity recommendation scoring. React, TypeScript, GraphQL.
+- **Nextware Technologies** | Software Engineer Intern. Front-end work on a wildfire-detection web portal (JavaScript/jQuery on a PHP backend).
 
 ## What I like building
 
